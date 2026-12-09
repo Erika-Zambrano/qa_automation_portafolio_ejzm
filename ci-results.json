@@ -1,15 +1,15 @@
 {
   "latest": {
-    "generatedAt": "2026-12-09T03:07:47.722Z",
+    "generatedAt": "2026-12-09T19:46:35.392Z",
     "commit": "e26e109",
     "trigger": "schedule",
-    "runUrl": "https://github.com/Erika-Zambrano/qa_automation_portafolio_ejzm/actions/runs/48218057910",
+    "runUrl": "https://github.com/Erika-Zambrano/qa_automation_portafolio_ejzm/actions/runs/48389159866",
     "total": 683,
     "passed": 680,
     "failed": 3,
     "flaky": 0,
     "skipped": 0,
-    "wallDuration": 132576
+    "wallDuration": 131212
   },
   "projects": [
     {
@@ -18,7 +18,7 @@
       "passed": 549,
       "failed": 0,
       "flaky": 0,
-      "duration": 4813
+      "duration": 4697
     },
     {
       "name": "portfolio",
@@ -26,7 +26,7 @@
       "passed": 10,
       "failed": 3,
       "flaky": 0,
-      "duration": 24390
+      "duration": 23813
     },
     {
       "name": "playground",
@@ -34,7 +34,7 @@
       "passed": 73,
       "failed": 0,
       "flaky": 0,
-      "duration": 68635
+      "duration": 69300
     },
     {
       "name": "api",
@@ -42,7 +42,7 @@
       "passed": 4,
       "failed": 0,
       "flaky": 0,
-      "duration": 1678
+      "duration": 1815
     },
     {
       "name": "api-playground-stateful",
@@ -50,7 +50,7 @@
       "passed": 44,
       "failed": 0,
       "flaky": 0,
-      "duration": 459
+      "duration": 436
     }
   ],
   "files": [
@@ -60,7 +60,7 @@
       "passed": 61,
       "failed": 0,
       "flaky": 0,
-      "duration": 1622,
+      "duration": 1612,
       "tags": [
         "@smoke",
         "@sanity",
@@ -73,7 +73,7 @@
       "passed": 101,
       "failed": 0,
       "flaky": 0,
-      "duration": 544,
+      "duration": 528,
       "tags": [
         "@smoke",
         "@sanity",
@@ -86,7 +86,7 @@
       "passed": 49,
       "failed": 0,
       "flaky": 0,
-      "duration": 944,
+      "duration": 929,
       "tags": [
         "@smoke",
         "@regression",
@@ -99,7 +99,7 @@
       "passed": 65,
       "failed": 0,
       "flaky": 0,
-      "duration": 319,
+      "duration": 302,
       "tags": [
         "@smoke",
         "@regression",
@@ -112,7 +112,7 @@
       "passed": 51,
       "failed": 0,
       "flaky": 0,
-      "duration": 368,
+      "duration": 359,
       "tags": [
         "@smoke",
         "@sanity",
@@ -125,7 +125,7 @@
       "passed": 104,
       "failed": 0,
       "flaky": 0,
-      "duration": 447,
+      "duration": 443,
       "tags": [
         "@smoke",
         "@sanity",
@@ -138,7 +138,7 @@
       "passed": 72,
       "failed": 0,
       "flaky": 0,
-      "duration": 389,
+      "duration": 363,
       "tags": [
         "@smoke",
         "@sanity",
@@ -151,7 +151,7 @@
       "passed": 46,
       "failed": 0,
       "flaky": 0,
-      "duration": 180,
+      "duration": 161,
       "tags": [
         "@regression"
       ]
@@ -162,7 +162,7 @@
       "passed": 3,
       "failed": 3,
       "flaky": 0,
-      "duration": 19786,
+      "duration": 19861,
       "tags": [
         "@smoke",
         "@regression"
@@ -174,7 +174,7 @@
       "passed": 7,
       "failed": 0,
       "flaky": 0,
-      "duration": 4604,
+      "duration": 3952,
       "tags": [
         "@smoke",
         "@regression"
@@ -186,7 +186,7 @@
       "passed": 17,
       "failed": 0,
       "flaky": 0,
-      "duration": 14427,
+      "duration": 14164,
       "tags": [
         "@smoke",
         "@regression"
@@ -198,7 +198,7 @@
       "passed": 15,
       "failed": 0,
       "flaky": 0,
-      "duration": 14578,
+      "duration": 15045,
       "tags": [
         "@smoke",
         "@regression"
@@ -210,7 +210,7 @@
       "passed": 15,
       "failed": 0,
       "flaky": 0,
-      "duration": 16954,
+      "duration": 17413,
       "tags": [
         "@smoke",
         "@regression"
@@ -222,7 +222,7 @@
       "passed": 3,
       "failed": 0,
       "flaky": 0,
-      "duration": 3129,
+      "duration": 3174,
       "tags": [
         "@smoke",
         "@regression"
@@ -234,7 +234,7 @@
       "passed": 23,
       "failed": 0,
       "flaky": 0,
-      "duration": 19547,
+      "duration": 19504,
       "tags": [
         "@smoke",
         "@regression"
@@ -246,7 +246,7 @@
       "passed": 4,
       "failed": 0,
       "flaky": 0,
-      "duration": 1678,
+      "duration": 1815,
       "tags": [
         "@sanity"
       ]
@@ -257,7 +257,7 @@
       "passed": 44,
       "failed": 0,
       "flaky": 0,
-      "duration": 459,
+      "duration": 436,
       "tags": [
         "@smoke",
         "@sanity",
@@ -271,7 +271,7 @@
       "title": "valid credentials return a token and the user",
       "project": "api-playground",
       "status": "passed",
-      "duration": 33,
+      "duration": 31,
       "tags": [
         "@smoke"
       ]
@@ -291,7 +291,7 @@
       "title": "the admin account carries the admin role",
       "project": "api-playground",
       "status": "passed",
-      "duration": 10,
+      "duration": 9,
       "tags": [
         "@sanity"
       ]
@@ -301,7 +301,7 @@
       "title": "the same user always gets the same id",
       "project": "api-playground",
       "status": "passed",
-      "duration": 9,
+      "duration": 10,
       "tags": [
         "@regression"
       ]
@@ -321,7 +321,7 @@
       "title": "a custom ttl controls expiresIn and exp",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -341,7 +341,7 @@
       "title": "passwords are case-sensitive",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -351,7 +351,7 @@
       "title": "unknown email and wrong password are indistinguishable",
       "project": "api-playground",
       "status": "passed",
-      "duration": 10,
+      "duration": 11,
       "tags": [
         "@regression"
       ]
@@ -411,7 +411,7 @@
       "title": "validation: blank email returns 400 email:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -431,7 +431,7 @@
       "title": "validation: password as number returns 400 password:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -451,7 +451,7 @@
       "title": "validation: null email returns 400 email:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -461,7 +461,7 @@
       "title": "validation: email too long returns 400 email:TOO_LONG",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -481,7 +481,7 @@
       "title": "validation: ttl zero returns 400 ttl:OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -501,7 +501,7 @@
       "title": "validation: ttl negative returns 400 ttl:OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -521,7 +521,7 @@
       "title": "validation: ttl string returns 400 ttl:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -531,7 +531,7 @@
       "title": "validation: unknown field returns 400 admin:UNKNOWN_FIELD",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -571,7 +571,7 @@
       "title": "SQL injection style credentials are just a failed login",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -581,7 +581,7 @@
       "title": "login exposes rate limit headers that count down",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@sanity"
       ]
@@ -591,7 +591,7 @@
       "title": "the sixth attempt in a window is blocked with 429 and Retry-After",
       "project": "api-playground",
       "status": "passed",
-      "duration": 15,
+      "duration": 13,
       "tags": [
         "@regression"
       ]
@@ -601,7 +601,7 @@
       "title": "a blocked client cannot log in even with valid credentials",
       "project": "api-playground",
       "status": "passed",
-      "duration": 14,
+      "duration": 12,
       "tags": [
         "@regression"
       ]
@@ -611,7 +611,7 @@
       "title": "different rate limit keys are tracked independently",
       "project": "api-playground",
       "status": "passed",
-      "duration": 11,
+      "duration": 10,
       "tags": [
         "@regression"
       ]
@@ -641,7 +641,7 @@
       "title": "GET /me returns the user for a valid token",
       "project": "api-playground",
       "status": "passed",
-      "duration": 8,
+      "duration": 7,
       "tags": [
         "@smoke"
       ]
@@ -651,7 +651,7 @@
       "title": "expiresAt matches the token ttl",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -661,7 +661,7 @@
       "title": "GET /me without Authorization returns 401 with a WWW-Authenticate challenge",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -681,7 +681,7 @@
       "title": "Authorization with no scheme returns 401",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -721,7 +721,7 @@
       "title": "the Bearer scheme is case-insensitive",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -731,7 +731,7 @@
       "title": "a malformed token (one segment) returns 401 TOKEN_INVALID",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -741,7 +741,7 @@
       "title": "a malformed token (two segments) returns 401 TOKEN_INVALID",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -771,7 +771,7 @@
       "title": "a malformed token (non-JSON header) returns 401 TOKEN_INVALID",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -781,7 +781,7 @@
       "title": "a token with a tampered payload is rejected",
       "project": "api-playground",
       "status": "passed",
-      "duration": 7,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -811,7 +811,7 @@
       "title": "the alg=none attack is rejected",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -821,7 +821,7 @@
       "title": "an HS512 header is rejected as an unsupported algorithm",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -831,7 +831,7 @@
       "title": "an expired token returns 401 TOKEN_EXPIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 1211,
+      "duration": 1210,
       "tags": [
         "@regression"
       ]
@@ -861,7 +861,7 @@
       "title": "logout requires a valid token",
       "project": "api-playground",
       "status": "passed",
-      "duration": 9,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -901,7 +901,7 @@
       "title": "the default shipping method is standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 7,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -931,7 +931,7 @@
       "title": "free shipping applies at exactly 10000 and not at 9900",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -951,7 +951,7 @@
       "title": "the free shipping threshold is evaluated after the discount",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -961,7 +961,7 @@
       "title": "SAVE10 takes 10 percent off before tax",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -991,7 +991,7 @@
       "title": "coupons are case-insensitive and trimmed",
       "project": "api-playground",
       "status": "passed",
-      "duration": 10,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -1001,7 +1001,7 @@
       "title": "an empty or blank coupon is treated as no coupon",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -1011,7 +1011,7 @@
       "title": "the pricing is deterministic",
       "project": "api-playground",
       "status": "passed",
-      "duration": 9,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -1021,7 +1021,7 @@
       "title": "totals identity holds: cart 0 coupon=none shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 9,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -1031,7 +1031,7 @@
       "title": "totals identity holds: cart 0 coupon=none shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 8,
+      "duration": 10,
       "tags": [
         "@regression"
       ]
@@ -1061,7 +1061,7 @@
       "title": "totals identity holds: cart 0 coupon=FIXED5 shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1101,7 +1101,7 @@
       "title": "totals identity holds: cart 1 coupon=none shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1131,7 +1131,7 @@
       "title": "totals identity holds: cart 1 coupon=SAVE10 shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1151,7 +1151,7 @@
       "title": "totals identity holds: cart 1 coupon=FIXED5 shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -1161,7 +1161,7 @@
       "title": "totals identity holds: cart 1 coupon=FREESHIP shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -1181,7 +1181,7 @@
       "title": "totals identity holds: cart 2 coupon=none shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1191,7 +1191,7 @@
       "title": "totals identity holds: cart 2 coupon=none shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -1211,7 +1211,7 @@
       "title": "totals identity holds: cart 2 coupon=SAVE10 shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 7,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1241,7 +1241,7 @@
       "title": "totals identity holds: cart 2 coupon=FREESHIP shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -1261,7 +1261,7 @@
       "title": "totals identity holds: cart 3 coupon=none shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1281,7 +1281,7 @@
       "title": "totals identity holds: cart 3 coupon=SAVE10 shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1301,7 +1301,7 @@
       "title": "totals identity holds: cart 3 coupon=FIXED5 shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -1391,7 +1391,7 @@
       "title": "totals identity holds: cart 4 coupon=FIXED5 shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 10,
+      "duration": 9,
       "tags": [
         "@regression"
       ]
@@ -1401,7 +1401,7 @@
       "title": "totals identity holds: cart 4 coupon=FREESHIP shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1491,7 +1491,7 @@
       "title": "totals identity holds: cart 5 coupon=FREESHIP shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1511,7 +1511,7 @@
       "title": "totals identity holds: cart 6 coupon=none shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -1541,7 +1541,7 @@
       "title": "totals identity holds: cart 6 coupon=FIXED5 shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1561,7 +1561,7 @@
       "title": "totals identity holds: cart 6 coupon=FREESHIP shipping=standard",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -1571,7 +1571,7 @@
       "title": "totals identity holds: cart 6 coupon=FREESHIP shipping=express",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1581,7 +1581,7 @@
       "title": "an unknown coupon returns 422 COUPON_INVALID",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -1591,7 +1591,7 @@
       "title": "the expired coupon returns 422 COUPON_EXPIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1611,7 +1611,7 @@
       "title": "a coupon of the wrong type is a validation error",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1621,7 +1621,7 @@
       "title": "coupon injection strings are just invalid coupons",
       "project": "api-playground",
       "status": "passed",
-      "duration": 11,
+      "duration": 12,
       "tags": [
         "@regression"
       ]
@@ -1681,7 +1681,7 @@
       "title": "item not an object returns 400 items[0]:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1711,7 +1711,7 @@
       "title": "productId float returns 400 items[0].productId:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 11,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1731,7 +1731,7 @@
       "title": "quantity float returns 400 items[0].quantity:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1761,7 +1761,7 @@
       "title": "quantity above 10 returns 400 items[0].quantity:OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -1801,7 +1801,7 @@
       "title": "unknown field returns 400 discount:UNKNOWN_FIELD",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -1811,7 +1811,7 @@
       "title": "quantity boundaries 1 and 10 are accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1821,7 +1821,7 @@
       "title": "20 different items are accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -1831,7 +1831,7 @@
       "title": "an unknown product returns 404 PRODUCT_NOT_FOUND",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1841,7 +1841,7 @@
       "title": "a sold out artwork returns 409 INSUFFICIENT_STOCK with available 0",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -1871,7 +1871,7 @@
       "title": "pricing a cart never changes the stock",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -1941,7 +1941,7 @@
       "title": "status=401 returns exactly that status",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -1961,7 +1961,7 @@
       "title": "status=404 returns exactly that status",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -2021,7 +2021,7 @@
       "title": "status=502 returns exactly that status",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -2051,7 +2051,7 @@
       "title": "status=599 returns exactly that status",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2131,7 +2131,7 @@
       "title": "invalid status \"600\" returns 400 OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2191,7 +2191,7 @@
       "title": "delay and status combine",
       "project": "api-playground",
       "status": "passed",
-      "duration": 306,
+      "duration": 304,
       "tags": [
         "@regression"
       ]
@@ -2211,7 +2211,7 @@
       "title": "invalid delay \"10001\" returns 400 OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2241,7 +2241,7 @@
       "title": "malformed=true returns a truncated JSON body that cannot be parsed",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2251,7 +2251,7 @@
       "title": "malformed combines with a status code",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -2271,7 +2271,7 @@
       "title": "failRate=1 always fails with 503 CHAOS_FAILURE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 20,
+      "duration": 19,
       "tags": [
         "@regression"
       ]
@@ -2281,7 +2281,7 @@
       "title": "failRate=0 never fails",
       "project": "api-playground",
       "status": "passed",
-      "duration": 30,
+      "duration": 26,
       "tags": [
         "@regression"
       ]
@@ -2291,7 +2291,7 @@
       "title": "failRate=0.5 produces both outcomes over many calls",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -2301,7 +2301,7 @@
       "title": "invalid failRate \"2\" returns 400 OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2311,7 +2311,7 @@
       "title": "invalid failRate \"-0.1\" returns 400 OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2321,7 +2321,7 @@
       "title": "invalid failRate \"abc\" returns 400 OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2331,7 +2331,7 @@
       "title": "invalid failRate \"NaN\" returns 400 OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2341,7 +2341,7 @@
       "title": "invalid failRate \"Infinity\" returns 400 OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2351,7 +2351,7 @@
       "title": "the endpoint echoes the method and the body",
       "project": "api-playground",
       "status": "passed",
-      "duration": 9,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -2361,7 +2361,7 @@
       "title": "status and body combine for failing writes",
       "project": "api-playground",
       "status": "passed",
-      "duration": 7,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -2391,7 +2391,7 @@
       "title": "an invalid token is rejected before anything else",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2421,7 +2421,7 @@
       "title": "an Idempotency-Key that is 65 characters is rejected",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2441,7 +2441,7 @@
       "title": "an Idempotency-Key that is symbols is rejected",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2451,7 +2451,7 @@
       "title": "an Idempotency-Key that is accents is rejected",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2461,7 +2461,7 @@
       "title": "an Idempotency-Key with 8 characters is accepted (validation runs next)",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2471,7 +2471,7 @@
       "title": "an Idempotency-Key with 64 characters is accepted (validation runs next)",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2501,7 +2501,7 @@
       "title": "a body that is not an object returns 400",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2541,7 +2541,7 @@
       "title": "duplicate items returns 422 items[1].productId:DUPLICATE_ITEM",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2551,7 +2551,7 @@
       "title": "missing shippingMethod returns 422 shippingMethod:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2571,7 +2571,7 @@
       "title": "missing shippingAddress returns 422 shippingAddress:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2581,7 +2581,7 @@
       "title": "shippingAddress as string returns 422 shippingAddress:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2601,7 +2601,7 @@
       "title": "unknown top-level field returns 422 total:UNKNOWN_FIELD",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2611,7 +2611,7 @@
       "title": "missing fullName returns 422 shippingAddress.fullName:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2621,7 +2621,7 @@
       "title": "one-letter fullName returns 422 shippingAddress.fullName:TOO_SHORT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2661,7 +2661,7 @@
       "title": "short city returns 422 shippingAddress.city:TOO_SHORT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2671,7 +2671,7 @@
       "title": "zip too short returns 422 shippingAddress.zip:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 9,
       "tags": [
         "@regression"
       ]
@@ -2691,7 +2691,7 @@
       "title": "zip with symbols returns 422 shippingAddress.zip:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2701,7 +2701,7 @@
       "title": "invalid country returns 422 shippingAddress.country:INVALID_OPTION",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2711,7 +2711,7 @@
       "title": "lowercase country returns 422 shippingAddress.country:INVALID_OPTION",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2731,7 +2731,7 @@
       "title": "card number with letters returns 422 payment.cardNumber:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2741,7 +2741,7 @@
       "title": "card number with spaces returns 422 payment.cardNumber:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2751,7 +2751,7 @@
       "title": "card number too short returns 422 payment.cardNumber:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -2761,7 +2761,7 @@
       "title": "card number too long returns 422 payment.cardNumber:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 9,
       "tags": [
         "@regression"
       ]
@@ -2781,7 +2781,7 @@
       "title": "card number as number returns 422 payment.cardNumber:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2801,7 +2801,7 @@
       "title": "expiry month 00 returns 422 payment.expiry:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2821,7 +2821,7 @@
       "title": "expiry without slash returns 422 payment.expiry:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2841,7 +2841,7 @@
       "title": "cvv with 2 digits returns 422 payment.cvv:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2861,7 +2861,7 @@
       "title": "cvv with letters returns 422 payment.cvv:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2881,7 +2881,7 @@
       "title": "unknown payment field returns 422 payment.holder:UNKNOWN_FIELD",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2901,7 +2901,7 @@
       "title": "card number boundaries of 13 and 19 digits pass the format check",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2911,7 +2911,7 @@
       "title": "all problems are reported together",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -2921,7 +2921,7 @@
       "title": "an unknown product returns 404",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@sanity"
       ]
@@ -2931,7 +2931,7 @@
       "title": "a sold out artwork returns 409 INSUFFICIENT_STOCK",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@sanity"
       ]
@@ -2941,7 +2941,7 @@
       "title": "asking for more than the stock returns 409",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2951,7 +2951,7 @@
       "title": "an invalid coupon returns 422 COUPON_INVALID",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -2981,7 +2981,7 @@
       "title": "a card without funds returns 402 INSUFFICIENT_FUNDS",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 4,
       "tags": [
         "@sanity"
       ]
@@ -2991,7 +2991,7 @@
       "title": "stock is checked before the card is charged",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3021,7 +3021,7 @@
       "title": "the error response never echoes the card data",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3041,7 +3041,7 @@
       "title": "every response carries X-Request-Id, no-store and CORS headers",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 3,
       "tags": [
         "@sanity"
       ]
@@ -3071,7 +3071,7 @@
       "title": "an invalid X-Request-Id (aaaaaaaaaaaa) is replaced by a generated one",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3111,7 +3111,7 @@
       "title": "error bodies carry the same request id as the header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -3141,7 +3141,7 @@
       "title": "/api/health rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 15,
+      "duration": 16,
       "tags": [
         "@regression"
       ]
@@ -3151,7 +3151,7 @@
       "title": "OPTIONS /api/reset answers the CORS preflight",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3161,7 +3161,7 @@
       "title": "/api/reset rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 17,
+      "duration": 15,
       "tags": [
         "@regression"
       ]
@@ -3171,7 +3171,7 @@
       "title": "OPTIONS /api/chaos answers the CORS preflight",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3191,7 +3191,7 @@
       "title": "OPTIONS /api/auth/login answers the CORS preflight",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -3211,7 +3211,7 @@
       "title": "OPTIONS /api/auth/register answers the CORS preflight",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3221,7 +3221,7 @@
       "title": "/api/auth/register rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 15,
+      "duration": 14,
       "tags": [
         "@regression"
       ]
@@ -3231,7 +3231,7 @@
       "title": "OPTIONS /api/auth/me answers the CORS preflight",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -3241,7 +3241,7 @@
       "title": "/api/auth/me rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 16,
+      "duration": 17,
       "tags": [
         "@regression"
       ]
@@ -3261,7 +3261,7 @@
       "title": "/api/auth/logout rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 16,
+      "duration": 14,
       "tags": [
         "@regression"
       ]
@@ -3281,7 +3281,7 @@
       "title": "/api/products rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 18,
+      "duration": 15,
       "tags": [
         "@regression"
       ]
@@ -3291,7 +3291,7 @@
       "title": "OPTIONS /api/products/1 answers the CORS preflight",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3301,7 +3301,7 @@
       "title": "/api/products/1 rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 14,
+      "duration": 16,
       "tags": [
         "@regression"
       ]
@@ -3311,7 +3311,7 @@
       "title": "OPTIONS /api/cart/price answers the CORS preflight",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -3321,7 +3321,7 @@
       "title": "/api/cart/price rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 15,
+      "duration": 14,
       "tags": [
         "@regression"
       ]
@@ -3341,7 +3341,7 @@
       "title": "/api/checkout rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 15,
+      "duration": 16,
       "tags": [
         "@regression"
       ]
@@ -3351,7 +3351,7 @@
       "title": "OPTIONS /api/orders/ord_x answers the CORS preflight",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -3381,7 +3381,7 @@
       "title": "/api/forms/submit rejects unsupported methods with 405 and an Allow header",
       "project": "api-playground",
       "status": "passed",
-      "duration": 14,
+      "duration": 16,
       "tags": [
         "@regression"
       ]
@@ -3441,7 +3441,7 @@
       "title": "malformed JSON (plain word) returns 400 INVALID_JSON",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -3451,7 +3451,7 @@
       "title": "a JSON body that is an array is rejected with 400",
       "project": "api-playground",
       "status": "passed",
-      "duration": 10,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -3471,7 +3471,7 @@
       "title": "a JSON body that is a number is rejected with 400",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -3521,7 +3521,7 @@
       "title": "a body over 100 KB returns 413 PAYLOAD_TOO_LARGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3531,7 +3531,7 @@
       "title": "every error uses the same envelope keys",
       "project": "api-playground",
       "status": "passed",
-      "duration": 9,
+      "duration": 12,
       "tags": [
         "@regression"
       ]
@@ -3581,7 +3581,7 @@
       "title": "names are trimmed",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3591,7 +3591,7 @@
       "title": "unicode names are accepted: José Ángel Núñez",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3611,7 +3611,7 @@
       "title": "unicode names are accepted: Zoë 🎨 Ñandú",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3621,7 +3621,7 @@
       "title": "unicode names are accepted: O'Brien-Smith",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3701,7 +3701,7 @@
       "title": "country AR is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3711,7 +3711,7 @@
       "title": "country BR is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3721,7 +3721,7 @@
       "title": "country CL is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3751,7 +3751,7 @@
       "title": "country US is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3761,7 +3761,7 @@
       "title": "country ES is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -3771,7 +3771,7 @@
       "title": "gender female is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3791,7 +3791,7 @@
       "title": "gender nonbinary is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3801,7 +3801,7 @@
       "title": "gender undisclosed is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3821,7 +3821,7 @@
       "title": "a leap day birth date is accepted",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -3841,7 +3841,7 @@
       "title": "missing fullName returns 422 fullName:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -3871,7 +3871,7 @@
       "title": "81-char fullName returns 422 fullName:TOO_LONG",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3901,7 +3901,7 @@
       "title": "email without at returns 422 email:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -3911,7 +3911,7 @@
       "title": "email without domain dot returns 422 email:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -3921,7 +3921,7 @@
       "title": "email with spaces returns 422 email:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -3951,7 +3951,7 @@
       "title": "missing country returns 422 country:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -3961,7 +3961,7 @@
       "title": "unknown country returns 422 country:INVALID_OPTION",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -3991,7 +3991,7 @@
       "title": "unknown gender returns 422 gender:INVALID_OPTION",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -4001,7 +4001,7 @@
       "title": "missing interests returns 422 interests:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -4021,7 +4021,7 @@
       "title": "interests as string returns 422 interests:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4031,7 +4031,7 @@
       "title": "interests with numbers returns 422 interests:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4051,7 +4051,7 @@
       "title": "duplicate interests returns 422 interests:DUPLICATE_ITEM",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4061,7 +4061,7 @@
       "title": "six interests returns 422 interests:OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4071,7 +4071,7 @@
       "title": "missing birthDate returns 422 birthDate:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4091,7 +4091,7 @@
       "title": "birthDate with slashes returns 422 birthDate:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4111,7 +4111,7 @@
       "title": "birthDate with time returns 422 birthDate:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4141,7 +4141,7 @@
       "title": "birthDate February 29 on a non-leap year returns 422 birthDate:INVALID_DATE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4161,7 +4161,7 @@
       "title": "birthDate in the future returns 422 birthDate:UNDERAGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4191,7 +4191,7 @@
       "title": "collectingYears negative returns 422 collectingYears:OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4201,7 +4201,7 @@
       "title": "collectingYears above 60 returns 422 collectingYears:OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4211,7 +4211,7 @@
       "title": "collectingYears as string returns 422 collectingYears:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4231,7 +4231,7 @@
       "title": "message too long returns 422 message:TOO_LONG",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4251,7 +4251,7 @@
       "title": "newsletter as string returns 422 newsletter:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4271,7 +4271,7 @@
       "title": "missing acceptTerms returns 422 acceptTerms:REQUIRED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 7,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4281,7 +4281,7 @@
       "title": "acceptTerms false returns 422 acceptTerms:TERMS_NOT_ACCEPTED",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4331,7 +4331,7 @@
       "title": "an empty object reports every required field at once",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4491,7 +4491,7 @@
       "title": "attachment name with slash returns 422 attachment.name:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4501,7 +4501,7 @@
       "title": "attachment name with backslash returns 422 attachment.name:INVALID_FORMAT",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4581,7 +4581,7 @@
       "title": "the default listing returns the first page of 5",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@smoke"
       ]
@@ -4591,7 +4591,7 @@
       "title": "every product matches the schema",
       "project": "api-playground",
       "status": "passed",
-      "duration": 46,
+      "duration": 40,
       "tags": [
         "@sanity"
       ]
@@ -4601,7 +4601,7 @@
       "title": "ids and skus are unique",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4611,7 +4611,7 @@
       "title": "the catalog includes the expected artists",
       "project": "api-playground",
       "status": "passed",
-      "duration": 7,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4711,7 +4711,7 @@
       "title": "pages do not overlap and cover the whole catalog",
       "project": "api-playground",
       "status": "passed",
-      "duration": 9,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -4781,7 +4781,7 @@
       "title": "invalid query ?pageSize=51 returns 400 pageSize:OUT_OF_RANGE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4831,7 +4831,7 @@
       "title": "invalid query ?sort=popularity returns 400 sort:INVALID_OPTION",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4841,7 +4841,7 @@
       "title": "invalid query ?inStock=yes returns 400 inStock:INVALID_TYPE",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4861,7 +4861,7 @@
       "title": "the boundary values pageSize=50 and page=1000 are valid",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -4891,7 +4891,7 @@
       "title": "filtering by artist with accents and spaces",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -4901,7 +4901,7 @@
       "title": "category=impressionism returns 2 artworks",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -4921,7 +4921,7 @@
       "title": "category=expressionism returns 1 artworks",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -4951,7 +4951,7 @@
       "title": "category=baroque returns 2 artworks",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -4961,7 +4961,7 @@
       "title": "category=abstract returns 3 artworks",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -4971,7 +4971,7 @@
       "title": "category=historical returns 1 artworks",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -4981,7 +4981,7 @@
       "title": "category=kinetic returns 3 artworks",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -4991,7 +4991,7 @@
       "title": "the sum of all category totals equals the catalog size",
       "project": "api-playground",
       "status": "passed",
-      "duration": 17,
+      "duration": 15,
       "tags": [
         "@regression"
       ]
@@ -5001,7 +5001,7 @@
       "title": "q searches title and artist, ignoring case",
       "project": "api-playground",
       "status": "passed",
-      "duration": 7,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -5011,7 +5011,7 @@
       "title": "q with no matches returns an empty list",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5041,7 +5041,7 @@
       "title": "inStock=true hides sold out artworks and inStock=false shows only them",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -5051,7 +5051,7 @@
       "title": "filters combine with AND",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5071,7 +5071,7 @@
       "title": "sort=price orders ascending",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5081,7 +5081,7 @@
       "title": "sort=-price orders descending",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -5101,7 +5101,7 @@
       "title": "sort=-year orders descending",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5111,7 +5111,7 @@
       "title": "sort=rating orders ascending",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -5131,7 +5131,7 @@
       "title": "sort=name orders ascending",
       "project": "api-playground",
       "status": "passed",
-      "duration": 15,
+      "duration": 13,
       "tags": [
         "@regression"
       ]
@@ -5141,7 +5141,7 @@
       "title": "sort=-name orders descending",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -5161,7 +5161,7 @@
       "title": "GET /products/:id returns the artwork",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@smoke"
       ]
@@ -5171,7 +5171,7 @@
       "title": "the detail matches the listing entry",
       "project": "api-playground",
       "status": "passed",
-      "duration": 30,
+      "duration": 32,
       "tags": [
         "@regression"
       ]
@@ -5201,7 +5201,7 @@
       "title": "an unknown id (999) returns 404 PRODUCT_NOT_FOUND",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5211,7 +5211,7 @@
       "title": "an unknown id (99999999999) returns 404 PRODUCT_NOT_FOUND",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5301,7 +5301,7 @@
       "title": "q=' OR '1'='1 is harmless in the catalog search",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5311,7 +5311,7 @@
       "title": "artist=' OR '1'='1 is harmless in the catalog filter",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5321,7 +5321,7 @@
       "title": "q=\"; DROP TABLE products;  is harmless in the catalog search",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5331,7 +5331,7 @@
       "title": "artist=\"; DROP TABLE products;  is harmless in the catalog filter",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5341,7 +5341,7 @@
       "title": "q=<script>alert(1)</script is harmless in the catalog search",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5351,7 +5351,7 @@
       "title": "artist=<script>alert(1)</script is harmless in the catalog filter",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5361,7 +5361,7 @@
       "title": "q=${7*7} is harmless in the catalog search",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5391,7 +5391,7 @@
       "title": "artist={{constructor.constructo is harmless in the catalog filter",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5411,7 +5411,7 @@
       "title": "artist=../../../etc/passwd is harmless in the catalog filter",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5421,7 +5421,7 @@
       "title": "q=%00 is harmless in the catalog search",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5431,7 +5431,7 @@
       "title": "artist=%00 is harmless in the catalog filter",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5451,7 +5451,7 @@
       "title": "artist=\\u0000 is harmless in the catalog filter",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5461,7 +5461,7 @@
       "title": "q=AAAAAAAAAAAAAAAAAAAAAAAA is harmless in the catalog search",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5471,7 +5471,7 @@
       "title": "artist=AAAAAAAAAAAAAAAAAAAAAAAA is harmless in the catalog filter",
       "project": "api-playground",
       "status": "passed",
-      "duration": 8,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5481,7 +5481,7 @@
       "title": "a hostile product id (..%2F..%2Fetc%2Fpass) never yields a server error",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5491,7 +5491,7 @@
       "title": "a hostile product id (%2e%2e) never yields a server error",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5501,7 +5501,7 @@
       "title": "a hostile product id (%00) never yields a server error",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -5531,7 +5531,7 @@
       "title": "a hostile product id (null) never yields a server error",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5551,7 +5551,7 @@
       "title": "a hostile product id (NaN) never yields a server error",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5561,7 +5561,7 @@
       "title": "a hostile product id (99999999999999999999) never yields a server error",
       "project": "api-playground",
       "status": "passed",
-      "duration": 2,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5571,7 +5571,7 @@
       "title": "hostile order ids return 404 without leaking details",
       "project": "api-playground",
       "status": "passed",
-      "duration": 20,
+      "duration": 15,
       "tags": [
         "@regression"
       ]
@@ -5581,7 +5581,7 @@
       "title": "error responses never expose stack traces or file paths",
       "project": "api-playground",
       "status": "passed",
-      "duration": 10,
+      "duration": 9,
       "tags": [
         "@regression"
       ]
@@ -5591,7 +5591,7 @@
       "title": "no technology disclosure headers are sent",
       "project": "api-playground",
       "status": "passed",
-      "duration": 3,
+      "duration": 2,
       "tags": [
         "@regression"
       ]
@@ -5611,7 +5611,7 @@
       "title": "a very long string value is handled",
       "project": "api-playground",
       "status": "passed",
-      "duration": 6,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -5621,7 +5621,7 @@
       "title": "forms reject the __proto__ key",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -5661,7 +5661,7 @@
       "title": "forms reject the role key",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -5671,7 +5671,7 @@
       "title": "registration cannot assign the admin role",
       "project": "api-playground",
       "status": "passed",
-      "duration": 5,
+      "duration": 4,
       "tags": [
         "@regression"
       ]
@@ -5691,7 +5691,7 @@
       "title": "the cart price cannot be overridden by the client",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 3,
       "tags": [
         "@regression"
       ]
@@ -5741,7 +5741,7 @@
       "title": "the token is never reflected in error responses",
       "project": "api-playground",
       "status": "passed",
-      "duration": 4,
+      "duration": 5,
       "tags": [
         "@regression"
       ]
@@ -5761,7 +5761,7 @@
       "title": "Should display the topbar and all 4 nav links",
       "project": "portfolio",
       "status": "passed",
-      "duration": 506,
+      "duration": 466,
       "tags": [
         "@smoke"
       ]
@@ -5771,7 +5771,7 @@
       "title": "Should display all 6 CV sections in Spanish",
       "project": "portfolio",
       "status": "failed",
-      "duration": 5723,
+      "duration": 5688,
       "tags": [
         "@smoke"
       ]
@@ -5781,7 +5781,7 @@
       "title": "Should navigate to the right page from each nav link",
       "project": "portfolio",
       "status": "passed",
-      "duration": 1071,
+      "duration": 1137,
       "tags": [
         "@smoke"
       ]
@@ -5791,7 +5791,7 @@
       "title": "Should switch the language to English via the UI",
       "project": "portfolio",
       "status": "failed",
-      "duration": 5842,
+      "duration": 5858,
       "tags": [
         "@regression"
       ]
@@ -5801,7 +5801,7 @@
       "title": "Should validate that the language persists after a page reload",
       "project": "portfolio",
       "status": "failed",
-      "duration": 6038,
+      "duration": 6109,
       "tags": [
         "@regression"
       ]
@@ -5811,7 +5811,7 @@
       "title": "Should validate that the html lang attribute follows the selected language",
       "project": "portfolio",
       "status": "passed",
-      "duration": 606,
+      "duration": 603,
       "tags": [
         "@regression"
       ]
@@ -5821,7 +5821,7 @@
       "title": "Should display the homepage with its title and topbar",
       "project": "portfolio",
       "status": "passed",
-      "duration": 629,
+      "duration": 630,
       "tags": [
         "@smoke"
       ]
@@ -5831,7 +5831,7 @@
       "title": "Should display all 4 nav links on every page",
       "project": "portfolio",
       "status": "passed",
-      "duration": 1500,
+      "duration": 854,
       "tags": [
         "@smoke"
       ]
@@ -5841,7 +5841,7 @@
       "title": "Should navigate to /cv and display the profile section",
       "project": "portfolio",
       "status": "passed",
-      "duration": 376,
+      "duration": 368,
       "tags": [
         "@smoke"
       ]
@@ -5851,7 +5851,7 @@
       "title": "Should navigate to /contact and display the contact form",
       "project": "portfolio",
       "status": "passed",
-      "duration": 386,
+      "duration": 349,
       "tags": [
         "@smoke"
       ]
@@ -5861,7 +5861,7 @@
       "title": "Should navigate to /reports and display a heading",
       "project": "portfolio",
       "status": "passed",
-      "duration": 423,
+      "duration": 406,
       "tags": [
         "@smoke"
       ]
@@ -5871,7 +5871,7 @@
       "title": "Should validate that the active nav link reflects the current page",
       "project": "portfolio",
       "status": "passed",
-      "duration": 673,
+      "duration": 748,
       "tags": [
         "@regression"
       ]
@@ -5881,7 +5881,7 @@
       "title": "Should display the language switcher with the current language",
       "project": "portfolio",
       "status": "passed",
-      "duration": 617,
+      "duration": 597,
       "tags": [
         "@regression"
       ]
@@ -5891,7 +5891,7 @@
       "title": "Should navigate to the gallery after a valid login",
       "project": "playground",
       "status": "passed",
-      "duration": 891,
+      "duration": 894,
       "tags": [
         "@smoke"
       ]
@@ -5901,7 +5901,7 @@
       "title": "Should display an error for wrong credentials",
       "project": "playground",
       "status": "passed",
-      "duration": 930,
+      "duration": 791,
       "tags": [
         "@regression"
       ]
@@ -5911,7 +5911,7 @@
       "title": "Should display an error for a locked account",
       "project": "playground",
       "status": "passed",
-      "duration": 889,
+      "duration": 834,
       "tags": [
         "@regression"
       ]
@@ -5921,7 +5921,7 @@
       "title": "Should validate the empty form shows field errors",
       "project": "playground",
       "status": "passed",
-      "duration": 818,
+      "duration": 798,
       "tags": [
         "@regression"
       ]
@@ -5931,7 +5931,7 @@
       "title": "Should switch the password visibility with the toggle",
       "project": "playground",
       "status": "passed",
-      "duration": 749,
+      "duration": 720,
       "tags": [
         "@regression"
       ]
@@ -5941,7 +5941,7 @@
       "title": "Should navigate back to the requested page after logging in",
       "project": "playground",
       "status": "passed",
-      "duration": 962,
+      "duration": 879,
       "tags": [
         "@regression"
       ]
@@ -5951,7 +5951,7 @@
       "title": "Should display the logged out state after logging out",
       "project": "playground",
       "status": "passed",
-      "duration": 756,
+      "duration": 741,
       "tags": [
         "@regression"
       ]
@@ -5961,7 +5961,7 @@
       "title": "Should display the login requirement when the token is rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 926,
+      "duration": 951,
       "tags": [
         "@regression"
       ]
@@ -5971,7 +5971,7 @@
       "title": "Should create an account and sign in when the terms are accepted",
       "project": "playground",
       "status": "passed",
-      "duration": 921,
+      "duration": 918,
       "tags": [
         "@smoke"
       ]
@@ -5981,7 +5981,7 @@
       "title": "Should validate the terms are mandatory",
       "project": "playground",
       "status": "passed",
-      "duration": 802,
+      "duration": 807,
       "tags": [
         "@smoke"
       ]
@@ -5991,7 +5991,7 @@
       "title": "Should display the terms and conditions when expanding the link",
       "project": "playground",
       "status": "passed",
-      "duration": 720,
+      "duration": 686,
       "tags": [
         "@regression"
       ]
@@ -6001,7 +6001,7 @@
       "title": "Should validate the empty form shows every required error",
       "project": "playground",
       "status": "passed",
-      "duration": 801,
+      "duration": 811,
       "tags": [
         "@regression"
       ]
@@ -6011,7 +6011,7 @@
       "title": "Should validate a weak password is rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 830,
+      "duration": 911,
       "tags": [
         "@regression"
       ]
@@ -6021,7 +6021,7 @@
       "title": "Should validate mismatched passwords are rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 907,
+      "duration": 905,
       "tags": [
         "@regression"
       ]
@@ -6031,7 +6031,7 @@
       "title": "Should display an error when the email is already registered",
       "project": "playground",
       "status": "passed",
-      "duration": 908,
+      "duration": 907,
       "tags": [
         "@regression"
       ]
@@ -6041,7 +6041,7 @@
       "title": "Should display an error when the server fails during sign up",
       "project": "playground",
       "status": "passed",
-      "duration": 847,
+      "duration": 835,
       "tags": [
         "@regression"
       ]
@@ -6051,7 +6051,7 @@
       "title": "Should navigate between sign up and login",
       "project": "playground",
       "status": "passed",
-      "duration": 770,
+      "duration": 776,
       "tags": [
         "@regression"
       ]
@@ -6061,7 +6061,7 @@
       "title": "Should display the login requirement for a guest",
       "project": "playground",
       "status": "passed",
-      "duration": 655,
+      "duration": 636,
       "tags": [
         "@smoke"
       ]
@@ -6071,7 +6071,7 @@
       "title": "Should display the empty cart notice for a logged in user",
       "project": "playground",
       "status": "passed",
-      "duration": 702,
+      "duration": 703,
       "tags": [
         "@regression"
       ]
@@ -6081,7 +6081,7 @@
       "title": "Should create an order when the payment succeeds",
       "project": "playground",
       "status": "passed",
-      "duration": 993,
+      "duration": 966,
       "tags": [
         "@smoke"
       ]
@@ -6091,7 +6091,7 @@
       "title": "Should validate the empty form shows the required errors",
       "project": "playground",
       "status": "passed",
-      "duration": 781,
+      "duration": 853,
       "tags": [
         "@regression"
       ]
@@ -6101,7 +6101,7 @@
       "title": "Should validate a card that fails the Luhn check is rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 1006,
+      "duration": 993,
       "tags": [
         "@regression"
       ]
@@ -6111,7 +6111,7 @@
       "title": "Should validate an expired card is rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 941,
+      "duration": 1020,
       "tags": [
         "@regression"
       ]
@@ -6121,7 +6121,7 @@
       "title": "Should display an error when the card is declined",
       "project": "playground",
       "status": "passed",
-      "duration": 972,
+      "duration": 1040,
       "tags": [
         "@regression"
       ]
@@ -6131,7 +6131,7 @@
       "title": "Should display an error when the card has no funds",
       "project": "playground",
       "status": "passed",
-      "duration": 1057,
+      "duration": 1040,
       "tags": [
         "@regression"
       ]
@@ -6141,7 +6141,7 @@
       "title": "Should validate the cart is kept after a declined payment",
       "project": "playground",
       "status": "passed",
-      "duration": 947,
+      "duration": 949,
       "tags": [
         "@regression"
       ]
@@ -6151,7 +6151,7 @@
       "title": "Should switch the shipping cost when choosing express",
       "project": "playground",
       "status": "passed",
-      "duration": 748,
+      "duration": 735,
       "tags": [
         "@regression"
       ]
@@ -6181,7 +6181,7 @@
       "title": "Should display an error when the stock runs out before paying",
       "project": "playground",
       "status": "passed",
-      "duration": 950,
+      "duration": 982,
       "tags": [
         "@regression"
       ]
@@ -6191,7 +6191,7 @@
       "title": "Should create an order with the coupon discount applied",
       "project": "playground",
       "status": "passed",
-      "duration": 1137,
+      "duration": 1094,
       "tags": [
         "@regression"
       ]
@@ -6201,7 +6201,7 @@
       "title": "Should validate the available stock is reduced after a purchase",
       "project": "playground",
       "status": "passed",
-      "duration": 1769,
+      "duration": 2114,
       "tags": [
         "@regression"
       ]
@@ -6211,7 +6211,7 @@
       "title": "Should create a request when every field is valid",
       "project": "playground",
       "status": "passed",
-      "duration": 1175,
+      "duration": 1291,
       "tags": [
         "@smoke"
       ]
@@ -6221,7 +6221,7 @@
       "title": "Should validate the empty form shows the required errors",
       "project": "playground",
       "status": "passed",
-      "duration": 843,
+      "duration": 924,
       "tags": [
         "@regression"
       ]
@@ -6231,7 +6231,7 @@
       "title": "Should validate the terms are mandatory",
       "project": "playground",
       "status": "passed",
-      "duration": 1099,
+      "duration": 1231,
       "tags": [
         "@regression"
       ]
@@ -6241,7 +6241,7 @@
       "title": "Should validate an invalid email is rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 1210,
+      "duration": 1216,
       "tags": [
         "@regression"
       ]
@@ -6251,7 +6251,7 @@
       "title": "Should validate an underage birth date is rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 1149,
+      "duration": 1170,
       "tags": [
         "@regression"
       ]
@@ -6261,7 +6261,7 @@
       "title": "Should validate a too long message is rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 1213,
+      "duration": 1230,
       "tags": [
         "@regression"
       ]
@@ -6271,7 +6271,7 @@
       "title": "Should validate interests are multi-select and gender is single-select",
       "project": "playground",
       "status": "passed",
-      "duration": 858,
+      "duration": 848,
       "tags": [
         "@regression"
       ]
@@ -6281,7 +6281,7 @@
       "title": "Should create a request with an attached file",
       "project": "playground",
       "status": "passed",
-      "duration": 1165,
+      "duration": 1200,
       "tags": [
         "@regression"
       ]
@@ -6291,7 +6291,7 @@
       "title": "Should validate a disallowed attachment type is rejected",
       "project": "playground",
       "status": "passed",
-      "duration": 1185,
+      "duration": 1200,
       "tags": [
         "@regression"
       ]
@@ -6301,7 +6301,7 @@
       "title": "Should display the terms when expanding the link",
       "project": "playground",
       "status": "passed",
-      "duration": 699,
+      "duration": 719,
       "tags": [
         "@regression"
       ]
@@ -6311,7 +6311,7 @@
       "title": "Should create a new request after resetting the form",
       "project": "playground",
       "status": "passed",
-      "duration": 1163,
+      "duration": 1146,
       "tags": [
         "@regression"
       ]
@@ -6321,7 +6321,7 @@
       "title": "Should validate the form values are sent in the request payload",
       "project": "playground",
       "status": "passed",
-      "duration": 1086,
+      "duration": 1082,
       "tags": [
         "@regression"
       ]
@@ -6331,7 +6331,7 @@
       "title": "Should display an error with the request id when the server fails",
       "project": "playground",
       "status": "passed",
-      "duration": 1101,
+      "duration": 1125,
       "tags": [
         "@regression"
       ]
@@ -6341,7 +6341,7 @@
       "title": "Should display an error when the response is malformed",
       "project": "playground",
       "status": "passed",
-      "duration": 1078,
+      "duration": 1092,
       "tags": [
         "@regression"
       ]
@@ -6351,7 +6351,7 @@
       "title": "Should validate the submit button is disabled while the request is in flight",
       "project": "playground",
       "status": "passed",
-      "duration": 1930,
+      "duration": 1939,
       "tags": [
         "@regression"
       ]
@@ -6361,7 +6361,7 @@
       "title": "Should navigate to every playground page from the topbar dropdown",
       "project": "playground",
       "status": "passed",
-      "duration": 1701,
+      "duration": 1722,
       "tags": [
         "@smoke"
       ]
@@ -6371,7 +6371,7 @@
       "title": "Should display the dropdown items only after opening it",
       "project": "playground",
       "status": "passed",
-      "duration": 740,
+      "duration": 766,
       "tags": [
         "@regression"
       ]
@@ -6381,7 +6381,7 @@
       "title": "Should display the guest session bar when nobody is logged in",
       "project": "playground",
       "status": "passed",
-      "duration": 688,
+      "duration": 686,
       "tags": [
         "@regression"
       ]
@@ -6391,7 +6391,7 @@
       "title": "Should display the first page of artworks with pagination",
       "project": "playground",
       "status": "passed",
-      "duration": 710,
+      "duration": 680,
       "tags": [
         "@smoke"
       ]
@@ -6401,7 +6401,7 @@
       "title": "Should navigate between result pages",
       "project": "playground",
       "status": "passed",
-      "duration": 841,
+      "duration": 836,
       "tags": [
         "@regression"
       ]
@@ -6411,7 +6411,7 @@
       "title": "Should validate the search filter narrows the results",
       "project": "playground",
       "status": "passed",
-      "duration": 797,
+      "duration": 813,
       "tags": [
         "@regression"
       ]
@@ -6421,7 +6421,7 @@
       "title": "Should display the empty state when no artwork matches",
       "project": "playground",
       "status": "passed",
-      "duration": 782,
+      "duration": 797,
       "tags": [
         "@regression"
       ]
@@ -6431,7 +6431,7 @@
       "title": "Should validate the artist filter keeps only that artist",
       "project": "playground",
       "status": "passed",
-      "duration": 811,
+      "duration": 788,
       "tags": [
         "@regression"
       ]
@@ -6441,7 +6441,7 @@
       "title": "Should validate the price sort orders the artworks ascending",
       "project": "playground",
       "status": "passed",
-      "duration": 680,
+      "duration": 682,
       "tags": [
         "@regression"
       ]
@@ -6451,7 +6451,7 @@
       "title": "Should display a sold out artwork with its add button disabled",
       "project": "playground",
       "status": "passed",
-      "duration": 679,
+      "duration": 665,
       "tags": [
         "@regression"
       ]
@@ -6461,7 +6461,7 @@
       "title": "Should validate the in stock filter hides sold out artworks",
       "project": "playground",
       "status": "passed",
-      "duration": 787,
+      "duration": 789,
       "tags": [
         "@regression"
       ]
@@ -6471,7 +6471,7 @@
       "title": "Should validate clearing the filters restores the full catalog",
       "project": "playground",
       "status": "passed",
-      "duration": 846,
+      "duration": 821,
       "tags": [
         "@regression"
       ]
@@ -6481,7 +6481,7 @@
       "title": "Should display an error and recover when the catalog request fails",
       "project": "playground",
       "status": "passed",
-      "duration": 752,
+      "duration": 761,
       "tags": [
         "@regression"
       ]
@@ -6491,7 +6491,7 @@
       "title": "Should display a loading-safe state when the catalog is slow",
       "project": "playground",
       "status": "passed",
-      "duration": 1527,
+      "duration": 1493,
       "tags": [
         "@regression"
       ]
@@ -6501,7 +6501,7 @@
       "title": "Should create a cart line and update the badge when adding an artwork",
       "project": "playground",
       "status": "passed",
-      "duration": 811,
+      "duration": 813,
       "tags": [
         "@smoke"
       ]
@@ -6511,7 +6511,7 @@
       "title": "Should validate the totals include tax and shipping",
       "project": "playground",
       "status": "passed",
-      "duration": 777,
+      "duration": 803,
       "tags": [
         "@regression"
       ]
@@ -6521,7 +6521,7 @@
       "title": "Should validate shipping is free above the threshold",
       "project": "playground",
       "status": "passed",
-      "duration": 717,
+      "duration": 719,
       "tags": [
         "@regression"
       ]
@@ -6531,7 +6531,7 @@
       "title": "Should validate quantity controls update the line and the total",
       "project": "playground",
       "status": "passed",
-      "duration": 871,
+      "duration": 873,
       "tags": [
         "@regression"
       ]
@@ -6541,7 +6541,7 @@
       "title": "Should validate a limited edition cannot exceed its stock",
       "project": "playground",
       "status": "passed",
-      "duration": 850,
+      "duration": 806,
       "tags": [
         "@regression"
       ]
@@ -6551,7 +6551,7 @@
       "title": "Should validate removing a line empties the cart",
       "project": "playground",
       "status": "passed",
-      "duration": 824,
+      "duration": 833,
       "tags": [
         "@regression"
       ]
@@ -6561,7 +6561,7 @@
       "title": "Should validate the cart persists after a reload",
       "project": "playground",
       "status": "passed",
-      "duration": 1146,
+      "duration": 1144,
       "tags": [
         "@regression"
       ]
@@ -6571,7 +6571,7 @@
       "title": "Should validate the SAVE10 coupon applies a discount",
       "project": "playground",
       "status": "passed",
-      "duration": 948,
+      "duration": 939,
       "tags": [
         "@regression"
       ]
@@ -6581,7 +6581,7 @@
       "title": "Should display an error for an unknown coupon",
       "project": "playground",
       "status": "passed",
-      "duration": 926,
+      "duration": 948,
       "tags": [
         "@regression"
       ]
@@ -6591,7 +6591,7 @@
       "title": "Should display an error for an expired coupon",
       "project": "playground",
       "status": "passed",
-      "duration": 939,
+      "duration": 935,
       "tags": [
         "@regression"
       ]
@@ -6601,7 +6601,7 @@
       "title": "Should validate the cart totals come from the pricing endpoint",
       "project": "playground",
       "status": "passed",
-      "duration": 822,
+      "duration": 796,
       "tags": [
         "@regression"
       ]
@@ -6611,7 +6611,7 @@
       "title": "Should switch the prices to the English format",
       "project": "playground",
       "status": "passed",
-      "duration": 704,
+      "duration": 770,
       "tags": [
         "@regression"
       ]
@@ -6621,7 +6621,7 @@
       "title": "GET /objects returns 200 with a non-empty array",
       "project": "api",
       "status": "passed",
-      "duration": 688,
+      "duration": 806,
       "tags": [
         "@sanity"
       ]
@@ -6631,7 +6631,7 @@
       "title": "GET /objects/:id returns 200 with id and name fields",
       "project": "api",
       "status": "passed",
-      "duration": 330,
+      "duration": 323,
       "tags": [
         "@sanity"
       ]
@@ -6641,7 +6641,7 @@
       "title": "POST /objects creates an object with the sent name",
       "project": "api",
       "status": "passed",
-      "duration": 326,
+      "duration": 345,
       "tags": [
         "@sanity"
       ]
@@ -6651,7 +6651,7 @@
       "title": "GET /objects with multiple ids returns exactly 3 items",
       "project": "api",
       "status": "passed",
-      "duration": 334,
+      "duration": 341,
       "tags": [
         "@sanity"
       ]
@@ -6661,7 +6661,7 @@
       "title": "a valid checkout creates a confirmed order",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 20,
+      "duration": 19,
       "tags": [
         "@smoke"
       ]
@@ -6671,7 +6671,7 @@
       "title": "the order total matches the cart pricing endpoint",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 9,
+      "duration": 11,
       "tags": [
         "@sanity"
       ]
@@ -6681,7 +6681,7 @@
       "title": "the order stores coupon=none shipping=standard",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 9,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -6711,7 +6711,7 @@
       "title": "the order stores coupon=FREESHIP shipping=express",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 7,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -6721,7 +6721,7 @@
       "title": "the order never exposes the card number, cvv or the internal user id",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 7,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -6761,7 +6761,7 @@
       "title": "every line of the cart reduces its own stock",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 16,
+      "duration": 15,
       "tags": [
         "@regression"
       ]
@@ -6771,7 +6771,7 @@
       "title": "the new stock is visible in the listing and in the detail",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 10,
+      "duration": 12,
       "tags": [
         "@regression"
       ]
@@ -6781,7 +6781,7 @@
       "title": "other artworks are not affected",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 8,
+      "duration": 10,
       "tags": [
         "@regression"
       ]
@@ -6791,7 +6791,7 @@
       "title": "the last copies can be bought one order at a time until it is sold out",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 23,
+      "duration": 22,
       "tags": [
         "@regression"
       ]
@@ -6801,7 +6801,7 @@
       "title": "a sold out artwork disappears from inStock=true and shows in inStock=false",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 8,
+      "duration": 9,
       "tags": [
         "@regression"
       ]
@@ -6831,7 +6831,7 @@
       "title": "a failed multi-line order does not reduce any stock",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 12,
+      "duration": 13,
       "tags": [
         "@regression"
       ]
@@ -6841,7 +6841,7 @@
       "title": "a declined card does not reduce the stock",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 11,
+      "duration": 10,
       "tags": [
         "@regression"
       ]
@@ -6851,7 +6851,7 @@
       "title": "POST /api/reset restores the initial stock",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 12,
+      "duration": 10,
       "tags": [
         "@regression"
       ]
@@ -6861,7 +6861,7 @@
       "title": "six parallel orders for five copies sell exactly five",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 13,
+      "duration": 11,
       "tags": [
         "@regression"
       ]
@@ -6871,7 +6871,7 @@
       "title": "parallel orders from different users never oversell",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 14,
+      "duration": 13,
       "tags": [
         "@regression"
       ]
@@ -6881,7 +6881,7 @@
       "title": "parallel orders with the same idempotency key create one order",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 15,
+      "duration": 14,
       "tags": [
         "@regression"
       ]
@@ -6891,7 +6891,7 @@
       "title": "one order for the last copy and concurrent price checks stay consistent",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 10,
+      "duration": 9,
       "tags": [
         "@regression"
       ]
@@ -6911,7 +6911,7 @@
       "title": "a replay does not reduce the stock again",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 10,
+      "duration": 9,
       "tags": [
         "@regression"
       ]
@@ -6921,7 +6921,7 @@
       "title": "a replay still works after the stock ran out",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 7,
+      "duration": 6,
       "tags": [
         "@regression"
       ]
@@ -6931,7 +6931,7 @@
       "title": "the same key with a different body returns 422 IDEMPOTENCY_KEY_REUSED",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 14,
+      "duration": 11,
       "tags": [
         "@regression"
       ]
@@ -6941,7 +6941,7 @@
       "title": "a different address with the same key is a different body",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 9,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -6971,7 +6971,7 @@
       "title": "a failed attempt does not burn the key",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 9,
+      "duration": 17,
       "tags": [
         "@regression"
       ]
@@ -6981,7 +6981,7 @@
       "title": "POST /api/reset forgets the idempotency keys",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 20,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -7021,7 +7021,7 @@
       "title": "reading an order requires authentication",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 13,
+      "duration": 11,
       "tags": [
         "@regression"
       ]
@@ -7031,7 +7031,7 @@
       "title": "a user cannot read an order placed by an admin",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 9,
+      "duration": 8,
       "tags": [
         "@regression"
       ]
@@ -7041,7 +7041,7 @@
       "title": "the order id is a signed token: tampering returns 404",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 19,
+      "duration": 17,
       "tags": [
         "@regression"
       ]
@@ -7051,7 +7051,7 @@
       "title": "an order for a forged owner cannot be created by editing the payload",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 8,
+      "duration": 7,
       "tags": [
         "@regression"
       ]
@@ -7081,7 +7081,7 @@
       "title": "reset clears the rate limit counters",
       "project": "api-playground-stateful",
       "status": "passed",
-      "duration": 18,
+      "duration": 17,
       "tags": [
         "@regression"
       ]
@@ -7397,6 +7397,18 @@
       "flaky": 0,
       "skipped": 0,
       "wallDuration": 132576
+    },
+    {
+      "generatedAt": "2026-12-09T19:46:35.392Z",
+      "commit": "e26e109",
+      "trigger": "schedule",
+      "runUrl": "https://github.com/Erika-Zambrano/qa_automation_portafolio_ejzm/actions/runs/48389159866",
+      "total": 683,
+      "passed": 680,
+      "failed": 3,
+      "flaky": 0,
+      "skipped": 0,
+      "wallDuration": 131212
     }
   ]
 }
